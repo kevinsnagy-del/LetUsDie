@@ -22,7 +22,7 @@ This is a **beta**: co-op is new ground in this game, so expect desyncs and roug
 - **The world in sync:** boxes, breakables and ambush lockdowns.
 - **Shared lives:** the death screen shares the party's lives instead of charging kill coins.
 - **Friendly fire:** off by default, switchable for the room.
-- **Ready check** before floor changes and at boss doors.
+- **Ready check** before floor changes and at boss doors. The host can switch it off (Let Us Die -> **No ready checks**): then the party travels at once, and a teammate stepping on an escalator takes everyone along.
 - **Pings:** mark a spot or an enemy for the whole party (middle mouse, left Alt or D-pad up).
 - **Something looks wrong?** Press **End**, or hold **D-pad up** for a second. The moment is marked in every player's log, together with what differs between your machines, and goes with your next bug report from Mod Drive 9000.
 - **Co-op notices**, and co-op error codes on the game's own error screen.
