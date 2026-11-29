@@ -1,5 +1,22 @@
 # Changelog
 
+## 0.9.18-beta
+- Update Mod Drive 9000 to 1.6.0 together with this version. **Everyone in a party needs this version.**
+- **A party is joined and opened only in the waiting room.** Accepting an invite or opening a room on a floor tells you to go to the waiting room first; nothing waits to happen when you get there.
+- **New option: No ready checks** (the host's setting). Floor changes, escalators, elevators and boss buttons go at once, and the party follows the host without being asked. A teammate who steps on an escalator takes the whole party along: the host's game rides that escalator, so the host still decides where the party goes. An elevator ride is still followed through the elevator menu (the host's floor is already selected).
+- **Shared lives no longer cost money.** In a base-game party, continuing with a shared life was charged as a paid continue, and a player without the money could have the game end.
+- **A teammate's finisher shows on your screen:** their body plays the finisher instead of standing still holding the enemy.
+- **Your own finisher no longer hangs.** If it ever stops halfway, it carries on by itself after a few seconds (or lets you go).
+- An enemy killed in a teammate's finisher falls over instead of standing up headless.
+- **Gates open for everyone:** a gate that opens on one player's screen opens on every screen.
+- **Escalator rides:** the party stands in a row on the escalator instead of inside each other.
+- Riding after the party waits the same 1.5 s for the escalator at any frame rate (at a high frame rate it gave up too soon).
+- **Waiting room:** using a facility (quest board, mushroom shop ...) no longer makes the visitor vanish and come back in a T-pose.
+- An opened item chest now really keeps its contents for teammates.
+- A teammate's gun hits from range now count on the host (they were refused past melee reach).
+- X now always opens the Steam invite on the Multiplayer screen.
+- The Join your party elevator shows the floor's in-game name instead of its code.
+
 ## 0.9.17-beta
 - **Everyone in a party needs this version** (the co-op data changed). Update Mod Drive 9000 to 1.5.1 together with it.
 - **Teammates move like themselves:** every animation layer of a teammate is shown on your screen (arms, upper body, weapon animations, play speed, aiming up and down). Eating, banging a vending machine, gore finishes, jumps, dodges and moving attacks no longer turn into a walk.
