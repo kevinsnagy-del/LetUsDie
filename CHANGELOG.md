@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.9.19-beta
+- Supports the LET IT DIE update of 1 December 2026 (game 5.0.7). Update Mod Drive 9000 to 1.7.0 together with this version. **Everyone in a party needs this version.**
+- **Floors no longer load empty for a teammate.** After following the host, a member's floor could come up with no ground or enemies and leave them stranded: their game had thrown away its own floor data while taking the host's.
+- **A teammate waits for the host's floor** before riding after the host, instead of arriving before the host's floor exists and being sent home.
+- Hazama floors (the dead ends) no longer send a teammate home.
+- Teammates on the same floor who came in at different entrances now count as being on the same floor.
+- The ready-check box no longer pops up late over an elevator menu (which then could not be used).
+- POSTMORTEM in a party: Kommodore Suzuki's fight is shared with the whole party, like every other boss.
+
 ## 0.9.18-beta
 - Update Mod Drive 9000 to 1.6.0 together with this version. **Everyone in a party needs this version.**
 - **A party is joined and opened only in the waiting room.** Accepting an invite or opening a room on a floor tells you to go to the waiting room first; nothing waits to happen when you get there.
