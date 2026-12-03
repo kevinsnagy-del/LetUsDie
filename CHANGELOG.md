@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.9.20-beta
+- Update Mod Drive 9000 to 1.7.1 together with this version. A party with 0.9.19-beta can still play together.
+
 ## 0.9.19-beta
 - Supports the LET IT DIE update of 1 December 2026 (game 5.0.7). Update Mod Drive 9000 to 1.7.0 together with this version. **Everyone in a party needs this version.**
 - **Floors no longer load empty for a teammate.** After following the host, a member's floor could come up with no ground or enemies and leave them stranded: their game had thrown away its own floor data while taking the host's.
