@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.9.21-beta
+- Works with Mod Drive 9000 1.7.1 or newer (1.7.2 recommended). A party with 0.9.20-beta can still play together.
+- **Floors no longer load empty after a co-op session.** A teammate's game could keep a co-op setting in its save after the session ended, and on the next start every floor came up with no ground and no enemies. It is now cleared before every solo floor; the party's rules (no friendly fire, no random events, no Jackals) no longer leak into solo play either.
+- **A teammate keeps their limit break** when their game takes the host's floor.
+- A very large floor no longer loses a piece on the way to a teammate.
+- The sync check no longer reports chests as out of sync while a floor is still loading.
+- Lighter on the frame rate while a teammate waits for the host's floor.
+
 ## 0.9.20-beta
 - Update Mod Drive 9000 to 1.7.1 together with this version. A party with 0.9.19-beta can still play together.
 
