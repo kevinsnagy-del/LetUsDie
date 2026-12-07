@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.9.22-beta
+- Works with Mod Drive 9000 1.7.1 or newer (1.7.3 recommended). **Update the whole party together:** the Tryptamine D trip home now has its own message.
+- **A co-op problem sends you to the waiting room, not the title screen.** Every co-op failure used to drop you back to the title.
+- **Everyone goes home with the host's Tryptamine D.** It shared a message with the ride home, so party members never followed it.
+- **Trashed items and beasts reach the party.** The drop types were swapped, so the party refused every item or live beast a teammate threw away.
+- **No more server crash after picking up a teammate's mushroom or beast** at the next ride (the game's server did not know its id). Note: carrying a teammate's dropped item home is not supported yet.
+- A teammate's bag is read correctly (it was read at the wrong size, so drop ownership and free slots were garbage).
+- Enemy ailments (poison, defence down ...) no longer bounce between machines.
+
 ## 0.9.21-beta
 - Works with Mod Drive 9000 1.7.1 or newer (1.7.2 recommended). A party with 0.9.20-beta can still play together.
 - **Floors no longer load empty after a co-op session.** A teammate's game could keep a co-op setting in its save after the session ended, and on the next start every floor came up with no ground and no enemies. It is now cleared before every solo floor; the party's rules (no friendly fire, no random events, no Jackals) no longer leak into solo play either.
