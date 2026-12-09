@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.9.23-beta
+- Needs Mod Drive 9000 1.7.5. A party with 0.9.22-beta can still play together.
+- **Picking up a teammate's dropped item makes it yours.** Everyone sees a dropped mushroom, item, beast or weapon, the first to pick it up gets it, and it disappears for everyone else. Carrying it home no longer ends the game -- it is yours at home like anything you found.
+
 ## 0.9.22-beta
 - Works with Mod Drive 9000 1.7.1 or newer (1.7.3 recommended). **Update the whole party together:** the Tryptamine D trip home now has its own message.
 - **A co-op problem sends you to the waiting room, not the title screen.** Every co-op failure used to drop you back to the title.
