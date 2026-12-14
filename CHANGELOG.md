@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.9.24-beta
+- Supports the LET IT DIE update of 14 December 2026 (game 5.0.8). Update Mod Drive 9000 to 1.8.0 together with this version. **Everyone in a party needs this version.**
+- **No more ready-check pop-ups.** "X is ready", "You are ready", "declined", "cancelled", "Everyone is ready" and "Ready check needed" are gone: the ready-check list at the top of the screen shows every answer, and stays up as EVERYONE IS READY once everyone has said yes.
+- **POSTMORTEM's own items work in co-op.** The party refused every mushroom, superweapon part and skill POSTMORTEM adds to the game (a teammate wearing one showed up in your own gear, and their drops of them were refused).
+- **The Four Forcemen's Red Napalm and Power are the same on every machine** (they were never matched up between machines).
+- **The same floor for everyone on a rooftop goal area.** A floor whose layout has no start room was refused, so a teammate could build a different floor.
+- A gate or other level event that reaches a teammate before their floor has finished loading is retried, not lost (a gate only the host opened could stay shut).
+- A teammate arriving beside the host is moved only once they have control (being moved during the walk-out could take control away).
+- A teammate's body no longer sets off things in the hub you walk into (the golden express elevator's doors, the hostess).
+- A teammate's copy of a Jackal no longer fails when the spot is taken.
+
 ## 0.9.23-beta
 - Needs Mod Drive 9000 1.7.5. A party with 0.9.22-beta can still play together.
 - **Picking up a teammate's dropped item makes it yours.** Everyone sees a dropped mushroom, item, beast or weapon, the first to pick it up gets it, and it disappears for everyone else. Carrying it home no longer ends the game -- it is yours at home like anything you found.
