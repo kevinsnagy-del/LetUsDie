@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.9.26-beta
+- **Everyone in a party needs this version:** it cannot play together with 0.9.25-beta or older. Update POSTMORTEM to 0.9.33-beta together with it.
+- **Anyone can start a ride.** Press the button at an escalator or confirm at an elevator and the party is asked. When everyone says yes, the ride starts by itself.
+- **One pickup, one owner.** Whoever takes an item from the floor, a chest or an enemy's item box has it, and it disappears for everyone else.
+- **Enemy item boxes open for the whole party,** like chests.
+- **A vending machine broken by one player is broken for everyone.**
+- **A party member's gore finish now kills the host's enemy too,** and the finishing move should no longer freeze on the other screen.
+- **Teammates and enemies move more smoothly.**
+- A teammate in a hub scene, such as the payout drone, should be animated instead of standing in a T-pose.
+- A living enemy that has lost its health bar gets it back.
+
 ## 0.9.25-beta
 - Needs Mod Drive 9000 1.8.1. **Everyone in a party needs this version:** it cannot play together with 0.9.24-beta or older.
 - **Riding together looks right.** The party steps onto elevators and escalators one by one, each to their own spot, and the elevator doors stay open while someone walks through.
