@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.9.25-beta
+- Needs Mod Drive 9000 1.8.1. **Everyone in a party needs this version:** it cannot play together with 0.9.24-beta or older.
+- **Riding together looks right.** The party steps onto elevators and escalators one by one, each to their own spot, and the elevator doors stay open while someone walks through.
+- **Your camera follows you again** after a floor starts (it could stay where the arrival scene left it).
+- **Heaven floors:** in 12 areas a party member never got the host's floor, waited 45 seconds and was sent home.
+- **After being sent home from a floor that was still waiting for the host,** no floor loaded any more until the game was restarted.
+- **Escalators work again when you play alone after a party.** They could stay shut for someone who had been a party member.
+- The party's rules (the same Jackals and mushrooms for everyone) now hold in every party, not only the first one after starting the game.
+- One trip home instead of two, and fewer hangs while a floor loads.
+- A teammate's rage box looks like your own.
+
 ## 0.9.24-beta
 - Supports the LET IT DIE update of 14 December 2026 (game 5.0.8). Update Mod Drive 9000 to 1.8.0 together with this version. **Everyone in a party needs this version.**
 - **No more ready-check pop-ups.** "X is ready", "You are ready", "declined", "cancelled", "Everyone is ready" and "Ready check needed" are gone: the ready-check list at the top of the screen shows every answer, and stays up as EVERYONE IS READY once everyone has said yes.
