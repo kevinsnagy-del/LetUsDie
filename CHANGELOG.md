@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.9.27-beta
+- **Everyone in a party needs this version:** it cannot play together with 0.9.26-beta or older. Update POSTMORTEM to 0.9.34-beta and Mod Drive 9000 to 1.8.2 together with it.
+- **Teammates in rooms without a floor,** such as Uncle Death's waiting room, now see each other.
+- **Far-away enemies get their health bar back** when you come close.
+- A Suzuki fight joined as a party member is no longer removed by mistake.
+
 ## 0.9.26-beta
 - **Everyone in a party needs this version:** it cannot play together with 0.9.25-beta or older. Update POSTMORTEM to 0.9.33-beta together with it.
 - **Anyone can start a ride.** Press the button at an escalator or confirm at an elevator and the party is asked. When everyone says yes, the ride starts by itself.
