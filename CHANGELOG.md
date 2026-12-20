@@ -1,5 +1,53 @@
 # Changelog
 
+## 0.9.28-beta
+- **Everyone in a party needs this version:** it cannot play together with 0.9.27-beta or older. Update POSTMORTEM to 0.9.35-beta and Mod Drive 9000 to 1.8.3 together with it.
+- **Being taken home by the party is free.** The game charged you the elevator's price, and closed itself with an error when you could not pay.
+- **Your hits stun enemies, and your head shots count,** also when you are not the host.
+- **Thrown sleep and smoke mushrooms, your own mines and the fire of a fire rod work** when you are not the host. Confusion and poison no longer count twice.
+- **The party can climb Hazama and Heaven together by escalator.**
+- **Coming back after a crash:** enemies move and fight again instead of gliding, chests that were opened stay open, and you can start a boss fight whose door was already open.
+- **The second try at the same boss** no longer leaves the boss frozen for a player who was not there the first time.
+- **A third player joining** no longer pulls everyone on the floor to the host.
+- **An invite you accept at the title screen is kept** until you are in the waiting room, and you leave your old room when you join another one.
+- **A teammate with a dead connection** no longer blocks the ready check, and one who left is named correctly.
+- The elevator in the waiting room asks the party when you are not the host.
+- A stop you cannot pay for is no longer offered.
+- A new room uses the friendly fire setting its page shows.
+- **Enemies stay where the host has them.** On a party member's screen they slid on past their place, sank into the floor or jumped back at the first hit.
+- **The party is always on one floor, in the base game too.** A teammate could stay behind with every way up closed. Now a yes to the ready check brings you along, whichever way the host went, and if you are apart any escalator takes you to the host.
+- **"Join your party" on the elevator** works without POSTMORTEM now.
+- **Everything that unlocks unlocks for the whole group,** also an elevator that one of you opened long ago.
+- **A player carried past the first mid-boss gets it as beaten** when the party beats a main boss, so their waiting room is complete.
+- **Trap rooms start for the whole party,** not only for the one who walked in.
+- **The ready check names who asked,** and the host is asked too instead of being ready by itself.
+- **Riding along shows no menus.** You walk into the elevator and it goes up.
+- **The escalators wait for kills for everyone in the party,** and anyone can ask for the ride once they are open.
+- **Teammates give way.** Standing in a narrow corridor no longer blocks the others.
+- **Rage moves play in full on the other screens,** and the steam of an iron can be seen there.
+- **A gore finish plays to its end on every screen,** in the same spot. So do throws from behind, counters, jump attacks and stomps. The other screens used to show only the opening.
+- **Rage moves that hold an enemy really hold it** for everyone: machete, pickaxe, claw, stun rod and beam sword. So does catching an animal.
+- **You hear your teammates' weapons:** chainsaw, drill, flame thrower, bike, laser, claws, blocks and reloads were silent on the other screens. Enemies' weapons too.
+- **You see your teammates' effects:** weapon charges, sleep, stars, eating, mushroom glow, broken armour, dodge flash and big kicks.
+- **Two items dropped right after each other** no longer get mixed up for the others.
+- **Going home and back to the same floor** gives everyone the host's floor again. Party members got a floor of their own the second time.
+- **Animals are one and the same for everyone.** A rat no longer runs two ways at once, a caught one is gone for all, and a roasted one lies there for all. The same goes for animals you let out of your bag.
+- **Every enemy shot can be seen and can hurt on every screen:** saws, knives, balls, pucks, sand, welders and thrown items reached only the host before.
+- **Every Jackal comes for the whole party,** not only the first one of a trip.
+- **Enemies get their health bar back** when a teammate's bar had taken its place.
+- **The big bosses fight one fight for the whole party.** On the other screens a boss now does what the host's does: the same moves, lasers, rages, mines and skeletons.
+- **Boss arenas are the same for everyone:** Jackson's three bombs (a bomb one of you disarms counts for all), Crowley's fireballs and lightning, and Black Thunder's stage rules. Walking into a boss arena asks the party first.
+- **Gunkanyama gives everyone their own gear back.** Two players wearing the same piece could take each other's, and in POSTMORTEM a party member's gear was lost.
+- **A Reversal that grabs a party member throws them** like it throws the host, instead of leaving them in its hands.
+- **Every shot and every blow moves on the other screens,** not only the first of a series.
+- **Friendly fire works for everyone** when the host turns it on. Only the host's hits counted before.
+- **Your armour skins are seen by your teammates.**
+- **A Forceman's fight starts for the whole party** when one of you pays at the desk. The others stood in front of a closed gate.
+- **Bosses use their stronger rage moves on every screen,** their voices are heard by everyone, and Jackson's head talks. Turrets flash when they fire, and the cylinder of Red Napalm's gun turns in a teammate's hand.
+- **Hits from far away count** for everyone in the party, whatever they were dealt with.
+- **Your HUD, escalators and floor changes keep working during the fight in the Pale Wind's arena,** where they took the floor for one still being built.
+- **Small enemies' tricks reach everyone:** snail poison, crab shells, beehives, burning skeletons, turret lasers and the treasure runner's dynamite.
+
 ## 0.9.27-beta
 - **Everyone in a party needs this version:** it cannot play together with 0.9.26-beta or older. Update POSTMORTEM to 0.9.34-beta and Mod Drive 9000 to 1.8.2 together with it.
 - **Teammates in rooms without a floor,** such as Uncle Death's waiting room, now see each other.
