@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.9.29-beta
+- **Everyone in a party needs this version:** it cannot play together with 0.9.28-beta or older. Update POSTMORTEM to 0.9.36-beta and Mod Drive 9000 to 1.8.4 together with it.
+- **The white Jackals of Hazama and Heaven are shared.** Each player used to fight their own.
+- **Every Jackal the host meets comes to the whole party,** also the second and third one, also when you arrive late or have never met a Jackal before.
+- **The host leaves a floor and comes back to it:** teammates who stayed there are told that it is a new floor and can use "Join your party".
+- **The room list shows only rooms you can play in.** Rooms with another version are counted in one line, and an invite to one says why it does not work.
+- Extra continues lent for a party no longer stay in your normal save when the game is closed by force.
+
 ## 0.9.28-beta
 - **Everyone in a party needs this version:** it cannot play together with 0.9.27-beta or older. Update POSTMORTEM to 0.9.35-beta and Mod Drive 9000 to 1.8.3 together with it.
 - **Being taken home by the party is free.** The game charged you the elevator's price, and closed itself with an error when you could not pay.
