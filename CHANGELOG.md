@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.9.30-beta
+- **Everyone in a party needs this version:** it cannot play together with 0.9.29-beta or older. Update POSTMORTEM to 0.9.37-beta and Mod Drive 9000 to 1.8.5 together with it.
+- **Your connection is more private.** With an up-to-date Steam, everything goes through Steam's relays instead of directly between players, so teammates do not see your IP address.
+- **Watching after a death, in the normal game too.** After your last death you follow the party as a ghost. In the normal game you can play again once the party has been back in the waiting room.
+- **Riding down with the host works.** Teammates could get stuck in the escalator when the host went down, and on some floors when they joined by elevator.
+- **The ready check stays answered.** With accents or symbols in the host's name it kept asking for ever. It also waits up to 30 seconds for a teammate who is dead but has a life left.
+- **Unstuck:** X (keyboard U) on the pause menu's "Quit the game?" card brings you to the host, or back to where you came in. Somebody who is stuck for 30 seconds is sent home by the game.
+- **The party goes on without its host.** Somebody else leads, and the room goes back to the one who made it when they return.
+- **More is shared:** the valve door on the first floor, beasts the host catches, live beasts you throw, roasted beasts, and what you swap out of a full bag.
+- **Public rooms are found through Steam as well,** so the room list still works when our own list is down.
+- Create Room says that rooms are opened in the waiting room.
+- Enemies are in step at once after a ride or when a party forms on a floor.
+
 ## 0.9.29-beta
 - **Everyone in a party needs this version:** it cannot play together with 0.9.28-beta or older. Update POSTMORTEM to 0.9.36-beta and Mod Drive 9000 to 1.8.4 together with it.
 - **The white Jackals of Hazama and Heaven are shared.** Each player used to fight their own.
