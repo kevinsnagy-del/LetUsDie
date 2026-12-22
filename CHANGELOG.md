@@ -1,5 +1,22 @@
 # Changelog
 
+## 0.9.31-beta
+- It can play together with 0.9.30-beta.
+- **Continues in the base game.** A free continue on the screen stays free when a teammate takes the last life at the same moment (it could cost coins, or end the game without enough of them). After the party's lives, your own daily free continues are offered before the paid one, and each is used up only once.
+- **Taking a teammate's weapon or armour home no longer ends the game** (base game, saves from the time the game was online).
+- **A teammate's weapon or armour you pick up stays yours,** also when it went into your bag in an unusual way.
+- A teammate's drop that fell through the floor is put back where it landed.
+- A crash during a party no longer adds free continues to your own.
+- **"You are out" ends again.** After a final death you could not rejoin that room any more, not even in a new run.
+- **The last one alive plays on.** When a player who led the party in the host's place died for good and went home, everybody else was taken home too.
+- **Escalators and votes work as soon as you arrive.** For up to a minute after a ride they could do nothing, or let somebody ride off alone.
+- **A teammate's item stays yours.** Picked up with a full bag or onto a stack, it was not registered in your save and could end the game later.
+- In POSTMORTEM you are no longer taken home while a menu, a death screen or a boss finisher is still running.
+- **Only Let Us Die players take a place in a room.** Somebody from another mod who ends up in the Steam room no longer takes a place or a player number. A room that is full says so.
+- **A public room opens even when Steam refuses one:** it becomes a hidden Steam room that is only on our own list.
+- "The host has left" no longer appears when the host is standing next to you, and "Your party moved on" is said again for a second trip to the same floor.
+- The note that a teammate's tower is from another day works in every room.
+
 ## 0.9.30-beta
 - **Everyone in a party needs this version:** it cannot play together with 0.9.29-beta or older. Update POSTMORTEM to 0.9.37-beta and Mod Drive 9000 to 1.8.5 together with it.
 - **Your connection is more private.** With an up-to-date Steam, everything goes through Steam's relays instead of directly between players, so teammates do not see your IP address.
