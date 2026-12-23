@@ -11,7 +11,8 @@ This is a **beta**: co-op is new ground in this game, so expect desyncs and roug
 ### Lobbies
 - A **MULTIPLAYER** button in the pause menu: host a room or join one.
 - **A room list:** open rooms are listed, so you can join without an invite.
-- **Room view:** see who is in the room; the host can kick (two steps), and anyone can leave or close the room.
+- **Room view:** see who is in the room; the host can kick a player, make a teammate the leader or open their Steam profile, and anyone can leave or close the room.
+- **The players you played with** are listed under the rooms: invite them again or open their Steam profile. The list stays on your PC.
 - **Same-mod check:** the game files of every player are compared before you play, so a version mismatch is caught at the start.
 
 ### Playing together
@@ -20,13 +21,13 @@ This is a **beta**: co-op is new ground in this game, so expect desyncs and roug
 - **The same floor:** followers play the host's floor layout, the same enemies and the same Pale Wind mushrooms.
 - **Enemies in sync:** the host decides enemy health, position and death; enemies go after every player; status ailments are shared.
 - **The world in sync:** boxes, breakables and ambush lockdowns.
-- **Shared lives:** the death screen shares the party's lives instead of charging kill coins.
+- **Your own continues:** a death costs only you, by the game's own rules (your free continues, then the paid one). Say no and you watch your party until they are home.
 - **Friendly fire:** off by default, switchable for the room.
 - **Ready check** before floor changes and at boss doors. The host can switch it off (Let Us Die -> **No ready checks**): then the party travels at once, and a teammate stepping on an escalator takes everyone along.
 - **Pings:** mark a spot or an enemy for the whole party (middle mouse, left Alt or D-pad up).
 - **Something looks wrong?** Press **End**, or hold **D-pad up** for a second. The moment is marked in every player's log, together with what differs between your machines, and goes with your next bug report from Mod Drive 9000.
 - **Co-op notices**, and co-op error codes on the game's own error screen.
-- **POSTMORTEM runs** can be played together when POSTMORTEM is installed.
+- **POSTMORTEM runs** can be played together when POSTMORTEM is installed. The room's **Run** row chooses between a new run and your saved ones.
 
 ### Options
 Under **Options, then Mod Drive 9000, then Let Us Die**:
