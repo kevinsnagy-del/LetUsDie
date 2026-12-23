@@ -1,5 +1,61 @@
 # Changelog
 
+## 0.9.32-beta
+- **Everyone in a party needs this version:** it cannot play together with 0.9.31-beta or older. Update POSTMORTEM and Mod Drive 9000 together with it.
+- **A POSTMORTEM run belongs to the players who started it.** From the first floor on nobody new can join the room, and it is not in the room list. When the run is over it opens again by itself. Lost the connection? Your room stands first in your list as YOUR RUN. The base game stays open: join a party any time.
+- **Choose the run your room plays** (POSTMORTEM): the room's page has a "Run" row with a new run and your saved ones.
+- **Make a teammate the leader.** Choose their card on the room's page and press left or right: Kick, Make leader or Steam profile. The room and the saved run go to them.
+- **The players you played with are listed under the rooms,** those of your saved runs first. Invite them to your room or open their Steam profile. The list stays on your PC.
+- **The room your saved run is played in stands first in the list,** also when a teammate opened a new one, today or next week.
+- **Lives are your own now.** The party no longer shares lives in the base game: you use your own free continues first, then the paid one, as when you play alone. Say no and you watch your party.
+- **Going back to the title leaves your room.** The room stayed open with you in it. If others are in it, it goes to one of them.
+- **A Steam invite you accept at the title works:** you join as soon as you are in the waiting room.
+- **The ready check waits until another question on your screen is answered.** Your Yes to it could be taken for that question's answer.
+- **The party waits up to 30 seconds** for a teammate on the paid continue screen too.
+- **Drops from teammates are no longer lost** while somebody is still loading the floor.
+- **A boss door no longer stays dead for a teammate** who had met that boss earlier in the same session.
+- **Coming late to a boss.** Whoever opens the boss door after the party's fight is over gets the way out too, instead of a boss nobody can finish.
+- **Escalators in the base game are no longer blocked for the host.** Walk up and press: that starts the ready check.
+- When the tower changes for the day (10:00 UTC) while you are playing, a party with players on the old and the new tower is told who has to go back to the waiting room.
+- **No more falling into the void when you arrive before the host.** You are put on solid ground beside them, or wait where you came in.
+- **Valves, gates, buttons and switches open for everybody,** also for a teammate who was still loading or came later.
+- **You see your teammates' cards on the room page.** They only came while both of you had a Multiplayer page open.
+- **Nobody stays behind in the waiting room** when the host takes the elevator: now and then a teammate did not hear of the ride.
+- A yes to the host's ride down no longer sends you up to the floor they are leaving.
+- **The party never waits longer than 30 seconds for somebody on the ground.** When the host changed floors first, elevators and boss doors could stay shut until they answered.
+- A host who stays on the death screen no longer holds the party: after 30 seconds, whoever takes the escalator or stands at the boss door leads on.
+- Your own Perfect Guard now staggers the enemy for the whole party, not only on your screen.
+- **The Barbmeat decals work for the whole party,** also when a teammate wears one or lands the last hit.
+- An enemy's drop is no longer doubled for teammates when it lands beside you just after you used up an item.
+- When the lead passes to a teammate, enemies no longer take your last hit a second time.
+- If your party moved on while you lay on the death screen, No now lets you follow and watch them instead of sending you home.
+- **Paying to get up after the leader died for good no longer takes you home.** You stay on the floor and lead the party on.
+- A leader who dies for good within a minute of an escalator ride passes the lead on at once.
+- **Enemies go for the player who hurts them most**, by the game's own rule: damage counts most, being close counts too. Before, a teammate standing much closer always drew them.
+- **A leader who lies dead no longer holds the party up.** When nobody answered the death screen for half a minute, the lead could stay with the dead player if the room's owner was already out.
+- **Two trips home shortly after each other:** you follow the second one at once too. Before, you could stand alone on the floor for up to a minute.
+- **When the leader takes the party home while you are still dead or in a scene, you follow as soon as you can.** Before, you could be handed the lead and stay behind alone.
+- Enemies no longer stand around for a moment when the teammate they were after falls.
+- A teammate who takes over as leader no longer locks out a living player because of a death from an earlier trip.
+- After Close Room the page shows that the room is closed.
+- "No ready checks" stays as the party had it when the lead passes to a teammate.
+- A Square Timber you throw can now be seen and picked up by teammates where it lands.
+- A room you open keeps the Scaling you chose, also right after you played in another room.
+- When another player takes over as leader, the old leader's ready check ends for everyone.
+- A vending machine or lever that a teammate used before you arrived is broken or pulled for you as well.
+- Enemies fight and can be killed when you are on a floor without the host.
+- An enemy that was removed at the host no longer stays standing for the others.
+- A teammate's screen effects no longer show on your screen.
+- A chest a teammate opened on another floor no longer opens yours.
+- Changed room settings reach everyone right away, friendly fire too.
+- With friendly fire on, a draining effect takes your health once, not twice.
+- A vending machine pays once, also when the player who broke it left and came back.
+- Pressing an escalator while the party's ride is about to start no longer sends you off alone, and it says that the ride is coming.
+- Jumping down a long way right after arriving no longer puts you back up.
+- Unstuck no longer puts you back into a closed boss arena.
+- "Join your party" tells you the way that really works.
+- Pings go away with the player who made them.
+
 ## 0.9.31-beta
 - It can play together with 0.9.30-beta.
 - **Continues in the base game.** A free continue on the screen stays free when a teammate takes the last life at the same moment (it could cost coins, or end the game without enough of them). After the party's lives, your own daily free continues are offered before the paid one, and each is used up only once.
@@ -19,11 +75,11 @@
 
 ## 0.9.30-beta
 - **Everyone in a party needs this version:** it cannot play together with 0.9.29-beta or older. Update POSTMORTEM to 0.9.37-beta and Mod Drive 9000 to 1.8.5 together with it.
-- **Your connection is more private.** With an up-to-date Steam, everything goes through Steam's relays instead of directly between players, so teammates do not see your IP address.
+- **Your connection is more private.** When everybody in the party has an up-to-date Steam, everything goes through Steam's relays instead of directly between players, so teammates do not see your IP address.
 - **Watching after a death, in the normal game too.** After your last death you follow the party as a ghost. In the normal game you can play again once the party has been back in the waiting room.
 - **Riding down with the host works.** Teammates could get stuck in the escalator when the host went down, and on some floors when they joined by elevator.
 - **The ready check stays answered.** With accents or symbols in the host's name it kept asking for ever. It also waits up to 30 seconds for a teammate who is dead but has a life left.
-- **Unstuck:** X (keyboard U) on the pause menu's "Quit the game?" card brings you to the host, or back to where you came in. Somebody who is stuck for 30 seconds is sent home by the game.
+- **Unstuck:** X (keyboard U) on the pause menu's "Quit the game?" card brings you back to your last safe ground, or to a teammate. It never sends you home.
 - **The party goes on without its host.** Somebody else leads, and the room goes back to the one who made it when they return.
 - **More is shared:** the valve door on the first floor, beasts the host catches, live beasts you throw, roasted beasts, and what you swap out of a full bag.
 - **Public rooms are found through Steam as well,** so the room list still works when our own list is down.
