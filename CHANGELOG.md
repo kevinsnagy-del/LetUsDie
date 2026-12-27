@@ -1,5 +1,34 @@
 # Changelog
 
+## 0.9.33-beta
+- **Everyone in a party needs this version.** Update POSTMORTEM and Mod Drive 9000 together with it.
+- **An escalator no longer stops for good** when a teammate's body stands in its steps. If your fighter ever stands still on a ride, the game frees you after 10 seconds.
+- **A boss or mid-boss everyone else sees is there for you too.** Jin-Die, for example, could stay invisible for one player.
+- **A slow loading screen no longer costs the leader the lead.**
+- Watching a party goes on through a short connection loss, and while a fallen teammate can still get up.
+- The sound of a teammate charging a shuriken stops when they are done.
+- **Buttons that open doors work for the whole party.** They opened only for the player who pressed them.
+- **The gates in two Amusement areas open for everyone too.** They stayed shut for the others.
+- **You see all of a teammate's gestures.** Many of them showed your teammate just standing there.
+- **You go home together with the host at once** when they take the elevator to the waiting room.
+- **Items a teammate dropped are there when you arrive.** Whoever came by elevator often did not see them, and items picked up long ago could appear again.
+- **Leaving to the title and coming back to a host on the same floor works.** The floor could load empty.
+- **A ride the game refuses no longer loads for ever.** You go on to another floor.
+- **"Finisher ended for you" gives you your fighter back** at Max, Jackson and Crowley.
+- **A boss that dies while it holds a teammate lets go of them.**
+- An animal dropped alive is there for a teammate who arrives later.
+- **An animal that burns lies roasted for everyone.** It ran on for the others and then vanished.
+- **The fighter that jumps out of a vending machine is the same enemy for everyone.** It could be mixed up with another one.
+- Gunkanyama's bout is ready for a teammate too who never talked to Uncle Death.
+- The ready question closes when you die under it, and comes back when you are up.
+- The button that closes the "session ended" window no longer answers the death screen behind it.
+- The party is no longer asked to be ready at a boss button that is switched off.
+- A boss door everyone was ready for opens as soon as a fallen host is up again.
+- A leader who leaves the room stays a member when they come back.
+- The skeletons Goto-9 and Crowley let out are the same enemies for everyone in the party.
+- Friends who are in the game are shown as playing.
+- Fixed: after leaving one party and joining another, a teammate could be invisible and their drops missing.
+
 ## 0.9.32-beta
 - **Everyone in a party needs this version:** it cannot play together with 0.9.31-beta or older. Update POSTMORTEM and Mod Drive 9000 together with it.
 - **A POSTMORTEM run belongs to the players who started it.** From the first floor on nobody new can join the room, and it is not in the room list. When the run is over it opens again by itself. Lost the connection? Your room stands first in your list as YOUR RUN. The base game stays open: join a party any time.
