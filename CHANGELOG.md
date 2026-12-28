@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.9.35-beta
+- **New: the community waiting room.** Meet other players of the mods while you stand in the waiting room, up to 12 in one place. Walk up to somebody to see their card, invite them to your room, mute or block them. It finds the others by itself. Off until you switch it on: Mod Drive tab, Let Us Die, "Community waiting room". Others then see your fighter, its gear and your Steam account.
+- **Chat in the community waiting room**, off until you switch it on there. Enter writes, Escape stops. Keyboard only.
+- Players of the base game and of POSTMORTEM meet their own kind.
+- A teammate who presses the escalator when the ride cannot start is told so. Nothing happened, without a word.
+- **Lockdowns: a teammate is not locked in again and again** while the host is still fighting. It could start over every 15 seconds, with its film.
+
 ## 0.9.34-beta
 - **Everyone in a party needs this version.** Update POSTMORTEM and Mod Drive 9000 together with it.
 - **Riding together looks right.** In the elevator everyone has their own place, two by two, and walks out after you. On the escalator your teammates stand on the steps behind you and walk off behind you. They used to jump ahead, stand inside each other or slide.
