@@ -26,6 +26,7 @@ This is a **beta**: co-op is new ground in this game, so expect desyncs and roug
 - **Ready check** before floor changes and at boss doors. The host can switch it off (Let Us Die -> **No ready checks**): then the party travels at once, and a teammate stepping on an escalator takes everyone along.
 - **Pings:** mark a spot or an enemy for the whole party (middle mouse, left Alt or D-pad up).
 - **Something looks wrong?** Press **End**, or hold **D-pad up** for a second. The moment is marked in every player's log, together with what differs between your machines, and goes with your next bug report from Mod Drive 9000.
+- **Community waiting room** (off until you switch it on): other players of the mods stand in your waiting room, up to 12 in one place. Walk up to somebody to see their card, invite them, mute or block them. An optional keyboard chat. It uses Steam's relays, so nobody sees your IP address; the others do see your fighter, its gear and your Steam account.
 - **Co-op notices**, and co-op error codes on the game's own error screen.
 - **POSTMORTEM runs** can be played together when POSTMORTEM is installed. The room's **Run** row chooses between a new run and your saved ones.
 
@@ -34,6 +35,7 @@ Under **Options, then Mod Drive 9000, then Let Us Die**:
 - **Party panel:** game style, classic or off; its size (30-100 % of your own health plate); its position (below your health plate, the four corners, middle left or right) and X / Y offsets; and a preview with three sample members.
 - **Health bars over allies:** the game's own name plate (name, level, HP) over each party member.
 - **Waiting-room visitors:** party members see each other in the waiting room.
+- **Community waiting room:** on / off, the chat, and the list of muted and blocked players.
 
 ## Install
 
