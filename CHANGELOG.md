@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.9.34-beta
+- **Everyone in a party needs this version.** Update POSTMORTEM and Mod Drive 9000 together with it.
+- **Riding together looks right.** In the elevator everyone has their own place, two by two, and walks out after you. On the escalator your teammates stand on the steps behind you and walk off behind you. They used to jump ahead, stand inside each other or slide.
+- **Coming up together no longer locks anyone in place.** The last one up could be stuck behind a teammate's body, without control.
+- **Stuck without control? Hold X** (U on the keyboard) and you are free. The line shows by itself. The end of an elevator ride frees you by itself after 10 seconds.
+- **The fight goes on while the host is down.** Teammates' weapons, bombs, fire and poison did nothing to enemies until the host was back up.
+- **A lockdown belongs to the whole party.** Teammates can finish it while the host is down, and it ends for everyone.
+- **What your weapons do to enemies now reaches everyone:** the Arc Welder's special that holds feet to the ground, the taser's wire, the knock-out punch, hits that go through a guard, and the special of the Steam Iron that blinds.
+- **Stomping on an animal stuns it for the whole party.** The others saw it run on.
+- **The decal that makes killed enemies explode works for whoever made the kill.** It asked the host's decals only.
+- **Bosses and mid-bosses judge by the player they are fighting,** not always by the host.
+- The shouts and shock waves of the Forcemen hit every player near them.
+- The ready check, the party window and the player cards have one yellow frame round the chosen line. It looked like two frames side by side.
+- A teammate you hit, grab or finish an enemy with turns with their whole body, not with their feet only.
+- A teammate without the collab pack sees your collab gear as plain gear of the same kind.
+
 ## 0.9.33-beta
 - **Everyone in a party needs this version.** Update POSTMORTEM and Mod Drive 9000 together with it.
 - **An escalator no longer stops for good** when a teammate's body stands in its steps. If your fighter ever stands still on a ride, the game frees you after 10 seconds.
