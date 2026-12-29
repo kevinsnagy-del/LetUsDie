@@ -12,7 +12,7 @@ This is a **beta**: co-op is new ground in this game, so expect desyncs and roug
 - A **MULTIPLAYER** button in the pause menu: host a room or join one.
 - **A room list:** open rooms are listed, so you can join without an invite.
 - **Room view:** see who is in the room; the host can kick a player, make a teammate the leader or open their Steam profile, and anyone can leave or close the room.
-- **The players you played with** are listed under the rooms: invite them again or open their Steam profile. The list stays on your PC.
+- **The players you played with** are listed under Recent Players: invite them again or open their Steam profile. The list stays on your PC.
 - **Same-mod check:** the game files of every player are compared before you play, so a version mismatch is caught at the start.
 
 ### Playing together
