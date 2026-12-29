@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.9.36-beta
+- **The multiplayer list is tidier:** Create Room, Recent Players, then the rooms you can join. The players you played with have their own page.
+
 ## 0.9.35-beta
 - **New: the community waiting room.** Meet other players of the mods while you stand in the waiting room, up to 12 in one place. Walk up to somebody to see their card, invite them to your room, mute or block them. It finds the others by itself. Off until you switch it on: Mod Drive tab, Let Us Die, "Community waiting room". Others then see your fighter, its gear and your Steam account.
 - **Chat in the community waiting room**, off until you switch it on there. Enter writes, Escape stops. Keyboard only.
