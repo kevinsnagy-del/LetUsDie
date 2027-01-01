@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.9.37-beta
+- Needs Mod Drive 9000 1.9.0. Everyone in a party should update: next to an older version the game says that your files differ.
+- **Unstuck works without a party too.** When your fighter is stuck, press X on the card that asks whether you want to quit.
+- **The multiplayer list:** the cursor stays on its room when others come and go.
+- **Chat** in the community waiting room: long lines wrap inside the box, and the text no longer runs over the name.
+- **Modded POSTMORTEM** rooms are a kind of their own. Both players need the same mods, and the room says so when something differs.
+- Gear from an add-on your teammate does not have looks like a weapon of the game on their PC.
+- The ready check's button says "Waiting..." while the others decide.
+
 ## 0.9.36-beta
 - **The multiplayer list is tidier:** Create Room, Recent Players, then the rooms you can join. The players you played with have their own page.
 
